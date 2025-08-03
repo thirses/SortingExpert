@@ -1,0 +1,2800 @@
+<?xml version="1.0"?>
+<LanguageLibrary xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Forms>
+    <FormItem>
+      <Key>AppsForm</Key>
+      <Value>AppsForm</Value>
+      <Controls>
+        <Item>
+          <Key>lblReportName</Key>
+          <Value>relatório</Value>
+        </Item>
+        <Item>
+          <Key>btnSent2Sorting</Key>
+          <Value>Enviar para a página de classificação em tempo real</Value>
+        </Item>
+        <Item>
+          <Key>btnApply</Key>
+          <Value>aplicação</Value>
+        </Item>
+        <Item>
+          <Key>lblRemark</Key>
+          <Value>observações</Value>
+        </Item>
+        <Item>
+          <Key>lblVersion</Key>
+          <Value>edição</Value>
+        </Item>
+        <Item>
+          <Key>lblSensor</Key>
+          <Value>sensor</Value>
+        </Item>
+        <Item>
+          <Key>lblModelName</Key>
+          <Value>Nome do Modelo</Value>
+        </Item>
+        <Item>
+          <Key>barBtnDeleteModel</Key>
+          <Value>apagar</Value>
+        </Item>
+        <Item>
+          <Key>barBtnSendToSorting</Key>
+          <Value>Enviar para a página de classificação em tempo real</Value>
+        </Item>
+        <Item>
+          <Key>barBtnPrint</Key>
+          <Value>imprimir o relatório</Value>
+        </Item>
+        <Item>
+          <Key>barBtnFileRename</Key>
+          <Value>Mudar o nome do ficheiro do modelo</Value>
+        </Item>
+        <Item>
+          <Key>btnSent2Train</Key>
+          <Value>Enviar para a página de formação do modelo</Value>
+        </Item>
+        <Item>
+          <Key>barBtnSendToTrain</Key>
+          <Value>Enviar para a página de formação do modelo</Value>
+        </Item>
+        <Item>
+          <Key>btnSent2OutlineSorting</Key>
+          <Value>Enviar para a página de ordenação de contornos</Value>
+        </Item>
+        <Item>
+          <Key>barBtnSendToOutlineSorting</Key>
+          <Value>Enviar para a página de ordenação de contornos</Value>
+        </Item>
+      </Controls>
+    </FormItem>
+    <FormItem>
+      <Key>BrowseForm</Key>
+      <Value>BrowseForm</Value>
+      <Controls>
+        <Item>
+          <Key>btnSent2Trian</Key>
+          <Value>Enviar para o modelo de formação</Value>
+        </Item>
+        <Item>
+          <Key>lblFileName</Key>
+          <Value>nome do ficheiro</Value>
+        </Item>
+        <Item>
+          <Key>btnFind</Key>
+          <Value>ecrã</Value>
+        </Item>
+        <Item>
+          <Key>btnSwitchPath</Key>
+          <Value>Mudar de pasta</Value>
+        </Item>
+        <Item>
+          <Key>btnDeviceModel</Key>
+          <Value>Modelo do equipamento</Value>
+        </Item>
+        <Item>
+          <Key>barBtnDelete</Key>
+          <Value>apagar</Value>
+        </Item>
+        <Item>
+          <Key>barBtnSend2Train</Key>
+          <Value>Enviar para o modelo de formação</Value>
+        </Item>
+        <Item>
+          <Key>barBtnAppend2Train</Key>
+          <Value>Adicionar ao modelo de treinamento</Value>
+        </Item>
+        <Item>
+          <Key>BtnAppend2Train</Key>
+          <Value>Adicionar ao modelo de treinamento</Value>
+        </Item>
+      </Controls>
+    </FormItem>
+    <FormItem>
+      <Key>EjectForm</Key>
+      <Value>EjectForm</Value>
+      <Controls>
+        <Item>
+          <Key>btnStartEject</Key>
+          <Value>Iniciar o sopro de ar</Value>
+        </Item>
+        <Item>
+          <Key>btnEjectSetting</Key>
+          <Value>Regulação do sopro de ar</Value>
+        </Item>
+        <Item>
+          <Key>labFrameRate</Key>
+          <Value>Taxa de quadro: 3000fps</Value>
+        </Item>
+      </Controls>
+    </FormItem>
+    <FormItem>
+      <Key>MainForm</Key>
+      <Value>SortingExpert</Value>
+      <Controls>
+        <Item>
+          <Key>labBrowse</Key>
+          <Value>recolher</Value>
+        </Item>
+        <Item>
+          <Key>labScan</Key>
+          <Value>imagens</Value>
+        </Item>
+        <Item>
+          <Key>labTran</Key>
+          <Value>formação</Value>
+        </Item>
+        <Item>
+          <Key>labApps</Key>
+          <Value>modelo</Value>
+        </Item>
+        <Item>
+          <Key>labSorting</Key>
+          <Value>Ordenação</Value>
+        </Item>
+        <Item>
+          <Key>labEject</Key>
+          <Value>Sopra</Value>
+        </Item>
+        <Item>
+          <Key>barItemLanguage</Key>
+          <Value>Multilingue</Value>
+        </Item>
+        <Item>
+          <Key>barBtnAbout</Key>
+          <Value>cerca de</Value>
+        </Item>
+        <Item>
+          <Key>barButtonImportCamFig</Key>
+          <Value>Importar o ficheiro de configuração da câmara</Value>
+        </Item>
+        <Item>
+          <Key>labOutlineSorting</Key>
+          <Value>Ordenação do contorno</Value>
+        </Item>
+        <Item>
+          <Key>barButtonItemGuide</Key>
+          <Value>Magos de Utilidade</Value>
+        </Item>
+      </Controls>
+    </FormItem>
+    <FormItem>
+      <Key>ScanForm</Key>
+      <Value>ViewForm</Value>
+      <Controls>
+        <Item>
+          <Key>labFrameRate</Key>
+          <Value>Taxa de quadros actual: 3000fps</Value>
+        </Item>
+        <Item>
+          <Key>btnConnectCamera</Key>
+          <Value>Ligar</Value>
+        </Item>
+        <Item>
+          <Key>btnStartScan</Key>
+          <Value>arranque</Value>
+        </Item>
+        <Item>
+          <Key>btnCameraSetting</Key>
+          <Value>Configuração da câmara</Value>
+        </Item>
+        <Item>
+          <Key>btndisplayandcalibsetting</Key>
+          <Value>Configuração do ecrã e da calibração</Value>
+        </Item>
+        <Item>
+          <Key>btn_SeleteBlack</Key>
+          <Value>Calibração negra</Value>
+        </Item>
+        <Item>
+          <Key>btn_SelectWhite</Key>
+          <Value>Calibração branca</Value>
+        </Item>
+        <Item>
+          <Key>btnsaveimage</Key>
+          <Value>Gravar a Imagem</Value>
+        </Item>
+        <Item>
+          <Key>dockPanel1</Key>
+          <Value>espectro</Value>
+        </Item>
+        <Item>
+          <Key>colGUANGPUBIANHAO</Key>
+          <Value>Número espectral</Value>
+        </Item>
+        <Item>
+          <Key>colYANSE</Key>
+          <Value>cor</Value>
+        </Item>
+        <Item>
+          <Key>btn_DeleteCheck</Key>
+          <Value>Apagar o alvo seleccionado</Value>
+        </Item>
+        <Item>
+          <Key>btn_DeleteAll</Key>
+          <Value>Apagar todos os alvos</Value>
+        </Item>
+        <Item>
+          <Key>btn_SaveToFile</Key>
+          <Value>Gravar o espectro seleccionado</Value>
+        </Item>
+        <Item>
+          <Key>btn_SaveAllToFile</Key>
+          <Value>Gravar todos os espectros</Value>
+        </Item>
+        <Item>
+          <Key>cb_ReflectanceDisplay</Key>
+          <Value>Exposição de reflectividade</Value>
+        </Item>
+        <Item>
+          <Key>cb_CurveSmoothing</Key>
+          <Value>Curvas suaves</Value>
+        </Item>
+        <Item>
+          <Key>btnPause</Key>
+          <Value>suspender</Value>
+        </Item>
+        <Item>
+          <Key>lblStartWaveLength</Key>
+          <Value>Começando o comprimento de onda</Value>
+        </Item>
+        <Item>
+          <Key>lblEndWaveLength</Key>
+          <Value>Longitude de onda final</Value>
+        </Item>
+      </Controls>
+    </FormItem>
+    <FormItem>
+      <Key>SortingForm</Key>
+      <Value>SortingForm</Value>
+      <Controls>
+        <Item>
+          <Key>labModelInfo</Key>
+          <Value>Nome do ficheiro do modelo</Value>
+        </Item>
+        <Item>
+          <Key>labFrameRate</Key>
+          <Value>Taxa de quadros actual: 3000fps</Value>
+        </Item>
+        <Item>
+          <Key>btnConnectCamera</Key>
+          <Value>Ligar</Value>
+        </Item>
+        <Item>
+          <Key>btnStartSorting</Key>
+          <Value>Iniciar a classificação</Value>
+        </Item>
+        <Item>
+          <Key>btnEjectSetting</Key>
+          <Value>Regulação do sopro de ar</Value>
+        </Item>
+        <Item>
+          <Key>btnCameraSetting</Key>
+          <Value>Configuração da câmara</Value>
+        </Item>
+        <Item>
+          <Key>btnCalibration</Key>
+          <Value>Calibração a preto e branco</Value>
+        </Item>
+        <Item>
+          <Key>dockPanel1</Key>
+          <Value>espectro</Value>
+        </Item>
+        <Item>
+          <Key>colGUANGPUBIANHAO</Key>
+          <Value>Número espectral</Value>
+        </Item>
+        <Item>
+          <Key>colYANSE</Key>
+          <Value>cor</Value>
+        </Item>
+        <Item>
+          <Key>cb_ReflectanceDisplay</Key>
+          <Value>Visualização de reflexão</Value>
+        </Item>
+        <Item>
+          <Key>cb_CurveSmoothing</Key>
+          <Value>Curva suave</Value>
+        </Item>
+        <Item>
+          <Key>btn_DeleteCheck</Key>
+          <Value>Borrar o alvo selecionado</Value>
+        </Item>
+        <Item>
+          <Key>btn_DeleteAll</Key>
+          <Value>Eliminar todos os alvos</Value>
+        </Item>
+        <Item>
+          <Key>btn_SaveToFile</Key>
+          <Value>Guardar o espectro selecionado</Value>
+        </Item>
+        <Item>
+          <Key>btn_SaveAllToFile</Key>
+          <Value>Guardar todos os espectros</Value>
+        </Item>
+        <Item>
+          <Key>lblStartWaveLength</Key>
+          <Value>Começando o comprimento de onda</Value>
+        </Item>
+        <Item>
+          <Key>lblEndWaveLength</Key>
+          <Value>Longitude de onda final</Value>
+        </Item>
+        <Item>
+          <Key>btnBlackCalibration</Key>
+          <Value>Calibração negra</Value>
+        </Item>
+        <Item>
+          <Key>btnWhiteCalibration</Key>
+          <Value>Calibração branca</Value>
+        </Item>
+      </Controls>
+    </FormItem>
+    <FormItem>
+      <Key>TrainForm</Key>
+      <Value>TrainForm</Value>
+      <Controls>
+        <Item>
+          <Key>btnFreshDisplay</Key>
+          <Value>Actualizar o Ecrã</Value>
+        </Item>
+        <Item>
+          <Key>hlLabelResetRange</Key>
+          <Value>Repor o intervalo</Value>
+        </Item>
+        <Item>
+          <Key>labelControl7</Key>
+          <Value>Intervalo de Imagens</Value>
+        </Item>
+        <Item>
+          <Key>hlLabelResetRGB</Key>
+          <Value>Reiniciar a banda RGB</Value>
+        </Item>
+        <Item>
+          <Key>labelControl6</Key>
+          <Value>Azul [nm]</Value>
+        </Item>
+        <Item>
+          <Key>labelControl5</Key>
+          <Value>Verde [nm]</Value>
+        </Item>
+        <Item>
+          <Key>labelControl4</Key>
+          <Value>Vermelho [nm]</Value>
+        </Item>
+        <Item>
+          <Key>labelControl3</Key>
+          <Value>Faixa de visualização RGB</Value>
+        </Item>
+        <Item>
+          <Key>labelControl2</Key>
+          <Value>modo de visualização</Value>
+        </Item>
+        <Item>
+          <Key>btnTrain</Key>
+          <Value>Iniciar a formação</Value>
+        </Item>
+        <Item>
+          <Key>tabPageAlgorithm</Key>
+          <Value>Algoritmo de classificação</Value>
+        </Item>
+        <Item>
+          <Key>labelControl8</Key>
+          <Value>teste</Value>
+        </Item>
+        <Item>
+          <Key>tabPagePreprocessing</Key>
+          <Value>Pré-processamento</Value>
+        </Item>
+        <Item>
+          <Key>treeListColumn1</Key>
+          <Value>nome</Value>
+        </Item>
+        <Item>
+          <Key>treeListDrawType</Key>
+          <Value>Tipo de selecção</Value>
+        </Item>
+        <Item>
+          <Key>treeListColumn3</Key>
+          <Value>cor</Value>
+        </Item>
+        <Item>
+          <Key>treeListcCLassificationColumn</Key>
+          <Value>classificação</Value>
+        </Item>
+        <Item>
+          <Key>btnClass</Key>
+          <Value>Editar a Categoria</Value>
+        </Item>
+        <Item>
+          <Key>labelControl1</Key>
+          <Value>Informação sobre formação</Value>
+        </Item>
+        <Item>
+          <Key>btnDeleteLabel</Key>
+          <Value>apagar</Value>
+        </Item>
+        <Item>
+          <Key>btnClearLabel</Key>
+          <Value>Limpar as marcas</Value>
+        </Item>
+        <Item>
+          <Key>btnClearModel</Key>
+          <Value>Limpar o modelo</Value>
+        </Item>
+        <Item>
+          <Key>btnDeleteModel</Key>
+          <Value>apagar</Value>
+        </Item>
+        <Item>
+          <Key>btnSaveToModelView</Key>
+          <Value>Gravar no 'Ver Modelo'</Value>
+        </Item>
+        <Item>
+          <Key>barBtnModelRename</Key>
+          <Value>renomear</Value>
+        </Item>
+        <Item>
+          <Key>barBtnUseModel</Key>
+          <Value>Modelo de aplicação</Value>
+        </Item>
+        <Item>
+          <Key>barBtnSend2Sorting</Key>
+          <Value>Enviar para "Classificação em Tempo Real"</Value>
+        </Item>
+        <Item>
+          <Key>barBtnThresholdEdit</Key>
+          <Value>Modificar o limiar</Value>
+        </Item>
+        <Item>
+          <Key>btnContourImage</Key>
+          <Value>Antevisão do Esboço</Value>
+        </Item>
+        <Item>
+          <Key>lcCtl</Key>
+          <Value>Número de contornos: 0</Value>
+        </Item>
+        <Item>
+          <Key>lblKernelInfo</Key>
+          <Value>Nome do Kernel</Value>
+        </Item>
+        <Item>
+          <Key>barBtnSend2OutlineSorting</Key>
+          <Value>Enviar para a 'Ordenação de Contornos'</Value>
+        </Item>
+        <Item>
+          <Key>chkUpDownLoad</Key>
+          <Value>Separem o espectro original e o espectro pré-processado por cima e baixo</Value>
+        </Item>
+        <Item>
+          <Key>rdoBoth</Key>
+          <Value>Mostrar dados brutos e dados pré-processados</Value>
+        </Item>
+        <Item>
+          <Key>rdoPanel1</Key>
+          <Value>Só mostrar dados brutos</Value>
+        </Item>
+        <Item>
+          <Key>rdoPanel2</Key>
+          <Value>Apenas mostrar dados pré-processados</Value>
+        </Item>
+        <Item>
+          <Key>colPreprocessType</Key>
+          <Value>Tipo de algoritmo</Value>
+        </Item>
+        <Item>
+          <Key>colPreprocessAlgorithm</Key>
+          <Value>Nome do algoritmo</Value>
+        </Item>
+        <Item>
+          <Key>colParams</Key>
+          <Value>parâmetro</Value>
+        </Item>
+        <Item>
+          <Key>colOperate</Key>
+          <Value>habilitado</Value>
+        </Item>
+        <Item>
+          <Key>btnAddPreprocess</Key>
+          <Value>Engadir algoritmo de preprocesso</Value>
+        </Item>
+        <Item>
+          <Key>btnExportCsv</Key>
+          <Value>Exportar informações de etiqueta</Value>
+        </Item>
+        <Item>
+          <Key>dockPanel1</Key>
+          <Value>Configurações de treinamento</Value>
+        </Item>
+        <Item>
+          <Key>dockPanel2</Key>
+          <Value>informação espectral</Value>
+        </Item>
+        <Item>
+          <Key>barBtnExportClass</Key>
+          <Value>Exportar informações de etiqueta</Value>
+        </Item>
+        <Item>
+          <Key>btnPreClearAll</Key>
+          <Value>vazio</Value>
+        </Item>
+        <Item>
+          <Key>btnPreDelete</Key>
+          <Value>eliminar</Value>
+        </Item>
+        <Item>
+          <Key>btnPreEdit</Key>
+          <Value>editar</Value>
+        </Item>
+        <Item>
+          <Key>btnPreApply</Key>
+          <Value>aplicação</Value>
+        </Item>
+        <Item>
+          <Key>btnPreAdd</Key>
+          <Value>recentemente adicionado</Value>
+        </Item>
+        <Item>
+          <Key>barBtnUseModelLabel</Key>
+          <Value>Etiquetas de aplicação</Value>
+        </Item>
+      </Controls>
+    </FormItem>
+    <FormItem>
+      <Key>CameraSettingForm</Key>
+      <Value>Configuração da câmara</Value>
+      <Controls>
+        <Item>
+          <Key>hlLabelResetRange</Key>
+          <Value>Repor o intervalo</Value>
+        </Item>
+        <Item>
+          <Key>labelControl7</Key>
+          <Value>Intervalo de Imagens</Value>
+        </Item>
+        <Item>
+          <Key>hlLabelResetRGB</Key>
+          <Value>Reiniciar a banda RGB</Value>
+        </Item>
+        <Item>
+          <Key>labelControl6</Key>
+          <Value>Azul [nm]</Value>
+        </Item>
+        <Item>
+          <Key>labelControl5</Key>
+          <Value>Verde [nm]</Value>
+        </Item>
+        <Item>
+          <Key>labelControl4</Key>
+          <Value>Vermelho [nm]</Value>
+        </Item>
+        <Item>
+          <Key>labelControl8</Key>
+          <Value>Faixa de visualização RGB</Value>
+        </Item>
+        <Item>
+          <Key>btnClose</Key>
+          <Value>determinar</Value>
+        </Item>
+        <Item>
+          <Key>sortingBaseButton1</Key>
+          <Value>Obter a taxa máxima de quadros</Value>
+        </Item>
+        <Item>
+          <Key>labelControl9</Key>
+          <Value>Taxa de quadros do ecrã em tempo real</Value>
+        </Item>
+        <Item>
+          <Key>labelControl3</Key>
+          <Value>ganho</Value>
+        </Item>
+        <Item>
+          <Key>btnreadmaxFrameRate</Key>
+          <Value>Obter a taxa máxima de quadros</Value>
+        </Item>
+        <Item>
+          <Key>labUseTime</Key>
+          <Value>Período de validade da calibração</Value>
+        </Item>
+        <Item>
+          <Key>labelControl2</Key>
+          <Value>Taxa de quadros</Value>
+        </Item>
+        <Item>
+          <Key>labelControl1</Key>
+          <Value>Tempo de exposição</Value>
+        </Item>
+        <Item>
+          <Key>checkFlipX</Key>
+          <Value>A imagem está espelhada e virada</Value>
+        </Item>
+      </Controls>
+    </FormItem>
+    <FormItem>
+      <Key>ClassSettingForm</Key>
+      <Value>Gestão da classificação</Value>
+      <Controls>
+        <Item>
+          <Key>btnColose</Key>
+          <Value>fechar</Value>
+        </Item>
+        <Item>
+          <Key>btnSaveName</Key>
+          <Value>Save</Value>
+        </Item>
+        <Item>
+          <Key>labelControl6</Key>
+          <Value>observações</Value>
+        </Item>
+        <Item>
+          <Key>chcEditthreshold</Key>
+          <Value>Activar o limiar</Value>
+        </Item>
+        <Item>
+          <Key>labelControl5</Key>
+          <Value>Limiar de classificação</Value>
+        </Item>
+        <Item>
+          <Key>labelControl4</Key>
+          <Value>código</Value>
+        </Item>
+        <Item>
+          <Key>labelControl3</Key>
+          <Value>cor</Value>
+        </Item>
+        <Item>
+          <Key>labelControl2</Key>
+          <Value>nome</Value>
+        </Item>
+        <Item>
+          <Key>labelControl1</Key>
+          <Value>Informações da classe</Value>
+        </Item>
+        <Item>
+          <Key>labelControl7</Key>
+          <Value>Classificação existente</Value>
+        </Item>
+        <Item>
+          <Key>columnColor</Key>
+          <Value>cor</Value>
+        </Item>
+        <Item>
+          <Key>gridColumn2</Key>
+          <Value>nome</Value>
+        </Item>
+      </Controls>
+    </FormItem>
+    <FormItem>
+      <Key>DisplayAndCalibrationSettingForm</Key>
+      <Value>Configuração da Calibração e do Ecrã</Value>
+      <Controls>
+        <Item>
+          <Key>groupControl2</Key>
+          <Value>Outras configurações</Value>
+        </Item>
+        <Item>
+          <Key>checkdisplayrefimg</Key>
+          <Value>Espectrograma de visualização</Value>
+        </Item>
+        <Item>
+          <Key>groupControl1</Key>
+          <Value>Estado do ficheiro de calibração</Value>
+        </Item>
+        <Item>
+          <Key>labelControl4</Key>
+          <Value>nome</Value>
+        </Item>
+        <Item>
+          <Key>labelControl3</Key>
+          <Value>nome</Value>
+        </Item>
+        <Item>
+          <Key>labelControl1</Key>
+          <Value>nome</Value>
+        </Item>
+        <Item>
+          <Key>labelControl2</Key>
+          <Value>nome</Value>
+        </Item>
+        <Item>
+          <Key>btnimportblackraw</Key>
+          <Value>Importar</Value>
+        </Item>
+        <Item>
+          <Key>btnimportblackref</Key>
+          <Value>Importar</Value>
+        </Item>
+        <Item>
+          <Key>btnimportwhiteraw</Key>
+          <Value>Importar</Value>
+        </Item>
+        <Item>
+          <Key>btnimportwhiteref</Key>
+          <Value>Importar</Value>
+        </Item>
+        <Item>
+          <Key>btnSave</Key>
+          <Value>Save</Value>
+        </Item>
+        <Item>
+          <Key>checkSavesawimage</Key>
+          <Value>Gravar os dados originais</Value>
+        </Item>
+        <Item>
+          <Key>chkSaveDisplayArea</Key>
+          <Value>Guardar apenas a área de visualização actual (nota: apenas capturar horizontalmente)</Value>
+        </Item>
+        <Item>
+          <Key>chkSplicingWhiteCalibrate</Key>
+          <Value>Dividir a seleção de calibração branca</Value>
+        </Item>
+        <Item>
+          <Key>chkOnlyCacheDisplayArea</Key>
+          <Value>Só os dados de caché na área de visualização</Value>
+        </Item>
+        <Item>
+          <Key>lblEffectiveHour</Key>
+          <Value>Tempo efetivo (h)</Value>
+        </Item>
+        <Item>
+          <Key>lblSampleInterval</Key>
+          <Value>Mostrar o intervalo de píxel (1~640)</Value>
+        </Item>
+      </Controls>
+    </FormItem>
+    <FormItem>
+      <Key>EjectIpSettingForm</Key>
+      <Value>Regulação do sopro de ar</Value>
+      <Controls>
+        <Item>
+          <Key>barEditItem12</Key>
+          <Value>Endereço IP do receptor de imagens</Value>
+        </Item>
+        <Item>
+          <Key>colTrachea</Key>
+          <Value>Número traqueal</Value>
+        </Item>
+        <Item>
+          <Key>colStartPixel</Key>
+          <Value>Pixel inicial</Value>
+        </Item>
+        <Item>
+          <Key>colEndPixel</Key>
+          <Value>Fim do Pixel</Value>
+        </Item>
+        <Item>
+          <Key>btnCreateConfig</Key>
+          <Value>Gerar uma nova configuração</Value>
+        </Item>
+        <Item>
+          <Key>lblPixelInterval</Key>
+          <Value>O intervalo entre as posições iniciais do pixel da traqueia adjacente</Value>
+        </Item>
+        <Item>
+          <Key>lblTracheaPixels</Key>
+          <Value>O número de pixels cobertos por uma única traqueia</Value>
+        </Item>
+        <Item>
+          <Key>lblPixelNumber</Key>
+          <Value>Contagem de pixels</Value>
+        </Item>
+        <Item>
+          <Key>lblEndPixel</Key>
+          <Value>Fim do Pixel</Value>
+        </Item>
+        <Item>
+          <Key>lblStartPixel</Key>
+          <Value>Pixel inicial</Value>
+        </Item>
+        <Item>
+          <Key>lblTrachea</Key>
+          <Value>Número de traqueia</Value>
+        </Item>
+        <Item>
+          <Key>labelControl6</Key>
+          <Value>Activar a taxa</Value>
+        </Item>
+        <Item>
+          <Key>labelControl4</Key>
+          <Value>Atraso do sopro de ar (milissegundos)</Value>
+        </Item>
+        <Item>
+          <Key>labelControl5</Key>
+          <Value>Tempo de sopro (milissegundos)</Value>
+        </Item>
+        <Item>
+          <Key>btnClose</Key>
+          <Value>determinar</Value>
+        </Item>
+        <Item>
+          <Key>labelControl3</Key>
+          <Value>Porta COM do equipamento de sopro</Value>
+        </Item>
+        <Item>
+          <Key>labelControl2</Key>
+          <Value>Número da porta</Value>
+        </Item>
+        <Item>
+          <Key>labelControl1</Key>
+          <Value>Endereço IP</Value>
+        </Item>
+        <Item>
+          <Key>btnApply</Key>
+          <Value>aplicação</Value>
+        </Item>
+        <Item>
+          <Key>chkTracheaDesc</Key>
+          <Value>Número traqueiro em ordem inversa</Value>
+        </Item>
+        <Item>
+          <Key>colOperate</Key>
+          <Value>operação</Value>
+        </Item>
+        <Item>
+          <Key>btnConnect</Key>
+          <Value>conectar</Value>
+        </Item>
+        <Item>
+          <Key>labelControl7</Key>
+          <Value>Activar os píxeles</Value>
+        </Item>
+        <Item>
+          <Key>lblLocalIP</Key>
+          <Value>Endereço IP local</Value>
+        </Item>
+        <Item>
+          <Key>lblLocalPort</Key>
+          <Value>Número de porto local</Value>
+        </Item>
+        <Item>
+          <Key>lblEjectPort</Key>
+          <Value>Número de porto de aparelho de sopramento</Value>
+        </Item>
+        <Item>
+          <Key>lblEjectCom</Key>
+          <Value>Porto do dispositivo de inflamação COM</Value>
+        </Item>
+        <Item>
+          <Key>lblEjectIp</Key>
+          <Value>Endereço IP do dispositivo de sopramento</Value>
+        </Item>
+        <Item>
+          <Key>chkTcpConnect</Key>
+          <Value>Método de conexão do dispositivo de sopramento de ar: TCP/IP</Value>
+        </Item>
+      </Controls>
+    </FormItem>
+    <FormItem>
+      <Key>FormThresholdChange</Key>
+      <Value>Modificação do limiar</Value>
+      <Controls>
+        <Item>
+          <Key>lblThreshold</Key>
+          <Value>limiar</Value>
+        </Item>
+        <Item>
+          <Key>lblErodeLevel</Key>
+          <Value>Corrosividade</Value>
+        </Item>
+        <Item>
+          <Key>btnOk</Key>
+          <Value>determinar</Value>
+        </Item>
+      </Controls>
+    </FormItem>
+    <FormItem>
+      <Key>FormThresholdMatting</Key>
+      <Value>Modificação do limiar</Value>
+      <Controls>
+        <Item>
+          <Key>lblPaiHeiDiSuanFa</Key>
+          <Value>Algoritmo de dedução de fundo preto</Value>
+        </Item>
+        <Item>
+          <Key>lblThreshold</Key>
+          <Value>Limiar de apagão</Value>
+        </Item>
+        <Item>
+          <Key>btnOk</Key>
+          <Value>determinar</Value>
+        </Item>
+        <Item>
+          <Key>lblErodeLevel</Key>
+          <Value>Corrosividade</Value>
+        </Item>
+      </Controls>
+    </FormItem>
+    <FormItem>
+      <Key>FromModelFileRename</Key>
+      <Value>renomear</Value>
+      <Controls>
+        <Item>
+          <Key>btnCancel</Key>
+          <Value>cancelar</Value>
+        </Item>
+        <Item>
+          <Key>btnOK</Key>
+          <Value>confirmar</Value>
+        </Item>
+        <Item>
+          <Key>lblName</Key>
+          <Value>nome</Value>
+        </Item>
+      </Controls>
+    </FormItem>
+    <FormItem>
+      <Key>FromModelRename</Key>
+      <Value>renomear</Value>
+      <Controls>
+        <Item>
+          <Key>btnCancel</Key>
+          <Value>cancelar</Value>
+        </Item>
+        <Item>
+          <Key>btnOK</Key>
+          <Value>confirmar</Value>
+        </Item>
+        <Item>
+          <Key>lblName</Key>
+          <Value>nome</Value>
+        </Item>
+      </Controls>
+    </FormItem>
+    <FormItem>
+      <Key>SaveFileOfName</Key>
+      <Value>Indique o nome do ficheiro</Value>
+      <Controls>
+        <Item>
+          <Key>lblName</Key>
+          <Value>nome</Value>
+        </Item>
+        <Item>
+          <Key>btnOK</Key>
+          <Value>confirmar</Value>
+        </Item>
+        <Item>
+          <Key>btnCancel</Key>
+          <Value>cancelar</Value>
+        </Item>
+      </Controls>
+    </FormItem>
+    <FormItem>
+      <Key>SelectTrainBandsForm</Key>
+      <Value>Seleccionar a faixa de treino</Value>
+      <Controls>
+        <Item>
+          <Key>chkShowToTrainForm</Key>
+          <Value>Mostrar o comprimento de onda seleccionado no gráfico de interface principal</Value>
+        </Item>
+        <Item>
+          <Key>btnSetSelection</Key>
+          <Value>Seleccionar Seleccionar</Value>
+        </Item>
+        <Item>
+          <Key>btnSelectAll</Key>
+          <Value>Seleccionar Tudo</Value>
+        </Item>
+        <Item>
+          <Key>btnClearSelection</Key>
+          <Value>vazio</Value>
+        </Item>
+        <Item>
+          <Key>btnReverseSelect</Key>
+          <Value>Selecção inversa</Value>
+        </Item>
+        <Item>
+          <Key>btnSave</Key>
+          <Value>confirmar</Value>
+        </Item>
+        <Item>
+          <Key>chkSameSelect</Key>
+          <Value>Todas as etiquetas usam a mesma banda de frequência selecionada</Value>
+        </Item>
+        <Item>
+          <Key>lblClass</Key>
+          <Value>etiqueta</Value>
+        </Item>
+      </Controls>
+    </FormItem>
+    <FormItem>
+      <Key>SortingConnectEject</Key>
+      <Value>Configuração da ligação do programa de sopro de ar</Value>
+      <Controls>
+        <Item>
+          <Key>btnClose</Key>
+          <Value>determinar</Value>
+        </Item>
+        <Item>
+          <Key>labelControl1</Key>
+          <Value>Endereço IP</Value>
+        </Item>
+        <Item>
+          <Key>btnGetIPAddress</Key>
+          <Value>Obter o endereço IP local</Value>
+        </Item>
+        <Item>
+          <Key>labelControl2</Key>
+          <Value>Número da porta</Value>
+        </Item>
+        <Item>
+          <Key>chkTcpEnable</Key>
+          <Value>Activar o dispositivo de sopramento da conexão TCP</Value>
+        </Item>
+      </Controls>
+    </FormItem>
+    <FormItem>
+      <Key>SortingSettingForm</Key>
+      <Value>Configuração da classificação</Value>
+      <Controls>
+        <Item>
+          <Key>btnClose</Key>
+          <Value>determinar</Value>
+        </Item>
+        <Item>
+          <Key>labelControl1</Key>
+          <Value>Intensidade de corrosão</Value>
+        </Item>
+        <Item>
+          <Key>checkOriImg</Key>
+          <Value>Mostrar a imagem original</Value>
+        </Item>
+      </Controls>
+    </FormItem>
+    <FormItem>
+      <Key>AboutForm</Key>
+      <Value>cerca de</Value>
+      <Controls>
+        <Item>
+          <Key>labVersionTitle</Key>
+          <Value>edição:</Value>
+        </Item>
+        <Item>
+          <Key>btnCheckUpdate</Key>
+          <Value>Verificar se há actualizações</Value>
+        </Item>
+        <Item>
+          <Key>label3</Key>
+          <Value>Introdução:</Value>
+        </Item>
+      </Controls>
+    </FormItem>
+    <FormItem>
+      <Key>NewVersionForm</Key>
+      <Value>NewVersionForm</Value>
+      <Controls>
+        <Item>
+          <Key>btnUpdateNow</Key>
+          <Value>Actualizar Agora</Value>
+        </Item>
+        <Item>
+          <Key>labTitle</Key>
+          <Value>Nova versão</Value>
+        </Item>
+        <Item>
+          <Key>btnUpdateLater</Key>
+          <Value>Lembra-me no futuro</Value>
+        </Item>
+        <Item>
+          <Key>btnIgnore</Key>
+          <Value>Ignorar a versão actual</Value>
+        </Item>
+      </Controls>
+    </FormItem>
+    <FormItem>
+      <Key>FormPreprocessEdit</Key>
+      <Value>Add/Edit Preprocessing Algorithm</Value>
+      <Controls>
+        <Item>
+          <Key>lblType</Key>
+          <Value>Tipo de algoritmo</Value>
+        </Item>
+        <Item>
+          <Key>lblName</Key>
+          <Value>algoritmo</Value>
+        </Item>
+        <Item>
+          <Key>lblParam1</Key>
+          <Value>Longitude do filtro</Value>
+        </Item>
+        <Item>
+          <Key>lblParam2</Key>
+          <Value>Frequência do filtro</Value>
+        </Item>
+        <Item>
+          <Key>btnOK</Key>
+          <Value>determinar</Value>
+        </Item>
+        <Item>
+          <Key>btnClose</Key>
+          <Value>cancelar</Value>
+        </Item>
+      </Controls>
+    </FormItem>
+    <FormItem>
+      <Key>UserGuideForm</Key>
+      <Value>Magos de Utilidade</Value>
+      <Controls>
+        <Item>
+          <Key>lblStep1</Key>
+          <Value>Passo 1:</Value>
+        </Item>
+        <Item>
+          <Key>btnImportFile</Key>
+          <Value>Importar o ficheiro de configuração da câmara</Value>
+        </Item>
+        <Item>
+          <Key>lblStep2</Key>
+          <Value>Passo 2:</Value>
+        </Item>
+        <Item>
+          <Key>btnConnectCamera</Key>
+          <Value>Conectar câmera</Value>
+        </Item>
+        <Item>
+          <Key>lblLinkFile</Key>
+          <Value>Problemas comuns causando falha de conexão</Value>
+        </Item>
+        <Item>
+          <Key>lblGain</Key>
+          <Value>Ganho (ganho alto recomendado)</Value>
+        </Item>
+        <Item>
+          <Key>lblExposureTime</Key>
+          <Value>tempo de exposição</Value>
+        </Item>
+        <Item>
+          <Key>btnSet2Device</Key>
+          <Value>Actualizar ao Instrumento</Value>
+        </Item>
+        <Item>
+          <Key>lblMaxFrame</Key>
+          <Value>???</Value>
+        </Item>
+        <Item>
+          <Key>lblArea</Key>
+          <Value>detecção</Value>
+        </Item>
+        <Item>
+          <Key>lblSignal</Key>
+          <Value>???</Value>
+        </Item>
+        <Item>
+          <Key>lblClarity</Key>
+          <Value>???</Value>
+        </Item>
+        <Item>
+          <Key>lblStep3</Key>
+          <Value>Passo 3:</Value>
+        </Item>
+        <Item>
+          <Key>btnAdjust</Key>
+          <Value>Começa a ajustar a clareza e o volume do sinal</Value>
+        </Item>
+        <Item>
+          <Key>lblStep3Result</Key>
+          <Value>O processo de ajuste começou</Value>
+        </Item>
+        <Item>
+          <Key>groupBox1</Key>
+          <Value>Taxa máxima de quadro (fps)</Value>
+        </Item>
+        <Item>
+          <Key>groupBox2</Key>
+          <Value>definição</Value>
+        </Item>
+        <Item>
+          <Key>groupBox3</Key>
+          <Value>sinal</Value>
+        </Item>
+        <Item>
+          <Key>labelControl2</Key>
+          <Value>Axuste do sinal: Coloque o quadro branco na área de medida, ajuste o tempo de exposição, faz o sinal entre 8000 e 15000</Value>
+        </Item>
+        <Item>
+          <Key>labelControl1</Key>
+          <Value>Axuste de clareza: Coloque o papel da grelha na área de medida, ajuste a abertura da lente para o máximo, ajuste o foco da lente para ajustar a clareza para o máximo.</Value>
+        </Item>
+      </Controls>
+    </FormItem>
+    <FormItem>
+      <Key>SplicingWhiteCalibrationForm</Key>
+      <Value>Dividir dados de calibração branca</Value>
+      <Controls>
+        <Item>
+          <Key>colParams</Key>
+          <Value>coordenar</Value>
+        </Item>
+        <Item>
+          <Key>btnOk</Key>
+          <Value>preservação</Value>
+        </Item>
+        <Item>
+          <Key>btnDelete</Key>
+          <Value>Borrar Seleccionado</Value>
+        </Item>
+        <Item>
+          <Key>grpPreArea</Key>
+          <Value>Previsualização</Value>
+        </Item>
+        <Item>
+          <Key>btnOkAndClose</Key>
+          <Value>Guardar e fechar</Value>
+        </Item>
+        <Item>
+          <Key>btnStartScan</Key>
+          <Value>Começa a coletar</Value>
+        </Item>
+        <Item>
+          <Key>btnPause</Key>
+          <Value>suspender</Value>
+        </Item>
+        <Item>
+          <Key>btnSaveAndSwitch</Key>
+          <Value>Guardar e mudar para calibração branca</Value>
+        </Item>
+        <Item>
+          <Key>btnCameraSetting</Key>
+          <Value>Configuração da câmara</Value>
+        </Item>
+        <Item>
+          <Key>groupBox1</Key>
+          <Value>por favor, clique na imagem para selecionar a área de calibração</Value>
+        </Item>
+        <Item>
+          <Key>lblTitle</Key>
+          <Value>Calibração negra</Value>
+        </Item>
+      </Controls>
+    </FormItem>
+    <FormItem>
+      <Key>LoadingForm</Key>
+      <Value>ShowDialogForm</Value>
+      <Controls>
+        <Item>
+          <Key>gpcCaption</Key>
+          <Value>título</Value>
+        </Item>
+      </Controls>
+    </FormItem>
+  </Forms>
+  <Prompts>
+    <Item>
+      <Key>本地模型文件</Key>
+      <Value>Ficheiro de modelo local</Value>
+    </Item>
+    <Item>
+      <Key>云端模型文件</Key>
+      <Value>Ficheiros de modelos baseados na nuvem</Value>
+    </Item>
+    <Item>
+      <Key>选择路径</Key>
+      <Value>Escolha um caminho</Value>
+    </Item>
+    <Item>
+      <Key>将删除相关原始文件，确定删除吗？</Key>
+      <Value>Você tem certeza de excluir os arquivos originais relevantes?</Value>
+    </Item>
+    <Item>
+      <Key>提示</Key>
+      <Value>Dicas</Value>
+    </Item>
+    <Item>
+      <Key>切换语言将重启软件，确定切换吗？</Key>
+      <Value>Mudar de idiomas irá reiniciar o software. Tem a certeza que deseja mudar?</Value>
+    </Item>
+    <Item>
+      <Key>未找到此模型的黑白校准文件或反射率文件，无法使用</Key>
+      <Value>Não foi possível encontrar o arquivo de calibração preto e branco ou arquivo de refletância para este modelo, incapaz de usar</Value>
+    </Item>
+    <Item>
+      <Key>模型信息：</Key>
+      <Value>Informações do modelo:</Value>
+    </Item>
+    <Item>
+      <Key>电脑未连接相机</Key>
+      <Value>O computador não está conectado à câmera</Value>
+    </Item>
+    <Item>
+      <Key>缺少反射率数据</Key>
+      <Value>Falta de dados de reflectância</Value>
+    </Item>
+    <Item>
+      <Key>缺少黑校准数据</Key>
+      <Value>Falta de dados de calibração em preto</Value>
+    </Item>
+    <Item>
+      <Key>缺少白校准数据</Key>
+      <Value>Falta de dados brancos de calibração</Value>
+    </Item>
+    <Item>
+      <Key>模型的光谱通道与相机的不匹配</Key>
+      <Value>Conformidade entre o canal espectral do modelo e a câmera</Value>
+    </Item>
+    <Item>
+      <Key>点击YES为黑校准，点击NO为白校准,点击Cancel未暗电流校准</Key>
+      <Value>Clique em SIM para calibração preta, clique em NÃO para calibração branca, clique em Cancelar para nenhuma calibração de corrente escura</Value>
+    </Item>
+    <Item>
+      <Key>链接成功</Key>
+      <Value>Ligação bem sucedida</Value>
+    </Item>
+    <Item>
+      <Key>标签</Key>
+      <Value>rótulo</Value>
+    </Item>
+    <Item>
+      <Key>模型</Key>
+      <Value>Modelo</Value>
+    </Item>
+    <Item>
+      <Key>选区数量少于两个，数量不够</Key>
+      <Value>O número de circunscrições eleitorais é inferior a dois, o que não é suficiente</Value>
+    </Item>
+    <Item>
+      <Key>缺少背景选区或未分类选区</Key>
+      <Value>Falta de selecção de antecedentes ou selecção não classificada</Value>
+    </Item>
+    <Item>
+      <Key>缺少目标选区</Key>
+      <Value>Área de selecção do alvo em falta</Value>
+    </Item>
+    <Item>
+      <Key>存在为标记类型的选区，请核实</Key>
+      <Value>Há uma seleção do tipo de marcador, por favor verifique</Value>
+    </Item>
+    <Item>
+      <Key>训练中...</Key>
+      <Value>Durante a formação</Value>
+    </Item>
+    <Item>
+      <Key>算法运行错误，未生成模型</Key>
+      <Value>Erro de execução do algoritmo, modelo não gerado</Value>
+    </Item>
+    <Item>
+      <Key>请先选择光谱图像</Key>
+      <Value>Seleccione primeiro a imagem espectral</Value>
+    </Item>
+    <Item>
+      <Key>波长集合</Key>
+      <Value>Conjunto de comprimento de onda</Value>
+    </Item>
+    <Item>
+      <Key>高光谱图像图片</Key>
+      <Value>Imagem hiperespectral</Value>
+    </Item>
+    <Item>
+      <Key>数量已经达到最大值</Key>
+      <Value>A quantidade atingiu o seu valor máximo</Value>
+    </Item>
+    <Item>
+      <Key>名称不能为空</Key>
+      <Value>O nome não pode estar vazio</Value>
+    </Item>
+    <Item>
+      <Key>名称重复</Key>
+      <Value>Duplicar o nome</Value>
+    </Item>
+    <Item>
+      <Key>初始化气吹控制失败</Key>
+      <Value>Falha na inicialização do controlo de sopro de ar</Value>
+    </Item>
+    <Item>
+      <Key>是</Key>
+      <Value>sim</Value>
+    </Item>
+    <Item>
+      <Key>否</Key>
+      <Value>não</Value>
+    </Item>
+    <Item>
+      <Key>常规</Key>
+      <Value>rotina</Value>
+    </Item>
+    <Item>
+      <Key>算法类型</Key>
+      <Value>Tipo de algoritmo</Value>
+    </Item>
+    <Item>
+      <Key>主成分数量(2-10)</Key>
+      <Value>Pontuação dos componentes principais (2-10)</Value>
+    </Item>
+    <Item>
+      <Key>训练集大小(0.5-1)</Key>
+      <Value>Tamanho do conjunto de treino (0,5-1)</Value>
+    </Item>
+    <Item>
+      <Key>训练波长数量</Key>
+      <Value>Número de comprimentos de onda de treino</Value>
+    </Item>
+    <Item>
+      <Key>训练循环步幅</Key>
+      <Value>Passo do ciclo de treino</Value>
+    </Item>
+    <Item>
+      <Key>训练的波长集合</Key>
+      <Value>O comprimento de onda definido para a formação</Value>
+    </Item>
+    <Item>
+      <Key>是否开启均值滤波</Key>
+      <Value>Deseja activar a filtragem média</Value>
+    </Item>
+    <Item>
+      <Key>均值滤波力度</Key>
+      <Value>Intensidade média de filtragem</Value>
+    </Item>
+    <Item>
+      <Key>是否开启标准化</Key>
+      <Value>Permitir ou não a normalização</Value>
+    </Item>
+    <Item>
+      <Key>缺少模型文件</Key>
+      <Value>Falta de dados do modelo</Value>
+    </Item>
+    <Item>
+      <Key>分选模块正在被使用</Key>
+      <Value>O módulo de classificação está a ser usado</Value>
+    </Item>
+    <Item>
+      <Key>当前帧率：</Key>
+      <Value>Taxa de quadros actual:</Value>
+    </Item>
+    <Item>
+      <Key>连接相机中...</Key>
+      <Value>Ligar a câmara</Value>
+    </Item>
+    <Item>
+      <Key>正在停止...</Key>
+      <Value>Parar</Value>
+    </Item>
+    <Item>
+      <Key>确定删除该样本吗？</Key>
+      <Value>Tem a certeza de apagar esta amostra?</Value>
+    </Item>
+    <Item>
+      <Key>确定清空所有样本吗？</Key>
+      <Value>Tens a certeza que limpas todas as amostras?</Value>
+    </Item>
+    <Item>
+      <Key>确定删除模型吗？</Key>
+      <Value>Tem a certeza de apagar o modelo?</Value>
+    </Item>
+    <Item>
+      <Key>确定清空所有模型吗？</Key>
+      <Value>Tens a certeza que limpas todos os modelos?</Value>
+    </Item>
+    <Item>
+      <Key>样本</Key>
+      <Value>amostra</Value>
+    </Item>
+    <Item>
+      <Key>预处理</Key>
+      <Value>Pré-processamento</Value>
+    </Item>
+    <Item>
+      <Key>是否开启均值滤波：</Key>
+      <Value>Deseja activar a filtragem média</Value>
+    </Item>
+    <Item>
+      <Key>是否开启标准化：</Key>
+      <Value>Permitir a normalização:</Value>
+    </Item>
+    <Item>
+      <Key>均值滤波力度：</Key>
+      <Value>Intensidade média de filtragem:</Value>
+    </Item>
+    <Item>
+      <Key>波长信息</Key>
+      <Value>Informação sobre o comprimento de onda</Value>
+    </Item>
+    <Item>
+      <Key>类别</Key>
+      <Value>categoria</Value>
+    </Item>
+    <Item>
+      <Key>取消</Key>
+      <Value>cancelar</Value>
+    </Item>
+    <Item>
+      <Key>确定</Key>
+      <Value>determinar</Value>
+    </Item>
+    <Item>
+      <Key>忽略</Key>
+      <Value>ignorar</Value>
+    </Item>
+    <Item>
+      <Key>中止</Key>
+      <Value>suspensão</Value>
+    </Item>
+    <Item>
+      <Key>重试</Key>
+      <Value>tentar novamente</Value>
+    </Item>
+    <Item>
+      <Key>未选中模型!</Key>
+      <Value>Nenhum modelo seleccionado!</Value>
+    </Item>
+    <Item>
+      <Key>模型未加载!</Key>
+      <Value>Modelo não carregado!</Value>
+    </Item>
+    <Item>
+      <Key>应用失败!</Key>
+      <Value>A aplicação falhou!</Value>
+    </Item>
+    <Item>
+      <Key>应用成功</Key>
+      <Value>Aplicação bem sucedida</Value>
+    </Item>
+    <Item>
+      <Key>发送成功</Key>
+      <Value>O envio foi bem sucedido</Value>
+    </Item>
+    <Item>
+      <Key>请选择相机配置文件</Key>
+      <Value>Seleccione por favor um ficheiro de configuração da câmara</Value>
+    </Item>
+    <Item>
+      <Key>相机配置文件导入成功!</Key>
+      <Value>O ficheiro de configuração da câmara foi importado com sucesso!</Value>
+    </Item>
+    <Item>
+      <Key>相机连接中...</Key>
+      <Value>Ligação à câmara</Value>
+    </Item>
+    <Item>
+      <Key>相机连接失败</Key>
+      <Value>A ligação à câmara falhou</Value>
+    </Item>
+    <Item>
+      <Key>相机连接成功</Key>
+      <Value>A câmara foi ligada com êxito</Value>
+    </Item>
+    <Item>
+      <Key>相机断开中...</Key>
+      <Value>Câmara desligada</Value>
+    </Item>
+    <Item>
+      <Key>相机已经断开</Key>
+      <Value>A câmara foi desligada</Value>
+    </Item>
+    <Item>
+      <Key>结束采集</Key>
+      <Value>Pára com isso</Value>
+    </Item>
+    <Item>
+      <Key>开始采集</Key>
+      <Value>arranque</Value>
+    </Item>
+    <Item>
+      <Key>暂停</Key>
+      <Value>suspender</Value>
+    </Item>
+    <Item>
+      <Key>连接相机</Key>
+      <Value>Ligar</Value>
+    </Item>
+    <Item>
+      <Key>断开连接</Key>
+      <Value>Desligar</Value>
+    </Item>
+    <Item>
+      <Key>正在将采集到的图像写入磁盘</Key>
+      <Value>Gravar as imagens recolhidas no disco</Value>
+    </Item>
+    <Item>
+      <Key>相机或GPU正在被使用</Key>
+      <Value>Câmara ou GPU em uso</Value>
+    </Item>
+    <Item>
+      <Key>正在启动...</Key>
+      <Value>Iniciar</Value>
+    </Item>
+    <Item>
+      <Key>校准文件缺失，无法显示校准后图像，自动切换为显示原始图像</Key>
+      <Value>O arquivo de calibração está ausente e não pode exibir a imagem calibrada.</Value>
+    </Item>
+    <Item>
+      <Key>请先连接相机</Key>
+      <Value>Ligue a câmara primeiro.</Value>
+    </Item>
+    <Item>
+      <Key>无图像</Key>
+      <Value>Sem imagem</Value>
+    </Item>
+    <Item>
+      <Key>所选区域需要完全覆盖一个像素点</Key>
+      <Value>A área selecionada precisa cobrir totalmente um pixel</Value>
+    </Item>
+    <Item>
+      <Key>超出当前数据范围</Key>
+      <Value>Para além do intervalo de dados actual</Value>
+    </Item>
+    <Item>
+      <Key>当前点的光谱数据已存在</Key>
+      <Value>Os dados espectrais do ponto atual já existem</Value>
+    </Item>
+    <Item>
+      <Key>超出图像范围</Key>
+      <Value>Para além do intervalo de imagens</Value>
+    </Item>
+    <Item>
+      <Key>校准线超出图像范围</Key>
+      <Value>A linha de calibração excede o intervalo de imagem</Value>
+    </Item>
+    <Item>
+      <Key>加载中</Key>
+      <Value>Carregamento</Value>
+    </Item>
+    <Item>
+      <Key>请先采集图像</Key>
+      <Value>Recolha as imagens primeiro</Value>
+    </Item>
+    <Item>
+      <Key>正在更新白板原始数据，如果确定，请点击图像上白板所在的位置</Key>
+      <Value>Atualizando os dados originais do quadro branco. Se confirmado, clique na localização do quadro branco na imagem</Value>
+    </Item>
+    <Item>
+      <Key>正在更新黑板原始数据，如果确定，请点击图像上黑板所在的位置</Key>
+      <Value>Atualizando os dados originais do quadro negro. Se confirmado, clique na localização do quadro negro na imagem</Value>
+    </Item>
+    <Item>
+      <Key>出现异常,请稍后重试</Key>
+      <Value>Ocorreu uma exceção, tente novamente mais tarde</Value>
+    </Item>
+    <Item>
+      <Key>未找黑白校准文件或反射率文件，无法使用</Key>
+      <Value>Não foi possível encontrar o arquivo de calibração preto e branco ou arquivo de refletância, incapaz de usar</Value>
+    </Item>
+    <Item>
+      <Key>保存中</Key>
+      <Value>Gravar</Value>
+    </Item>
+    <Item>
+      <Key>保存完成</Key>
+      <Value>Gravar concluído</Value>
+    </Item>
+    <Item>
+      <Key>数据保存失败</Key>
+      <Value>A gravação dos dados falhou</Value>
+    </Item>
+    <Item>
+      <Key>无数据</Key>
+      <Value>Não existem dados disponíveis</Value>
+    </Item>
+    <Item>
+      <Key>未选中任何数据</Key>
+      <Value>Nenhum dado seleccionado</Value>
+    </Item>
+    <Item>
+      <Key>导出</Key>
+      <Value>exportação</Value>
+    </Item>
+    <Item>
+      <Key>文件</Key>
+      <Value>ficheiro</Value>
+    </Item>
+    <Item>
+      <Key>保存成功</Key>
+      <Value>Gravar com sucesso</Value>
+    </Item>
+    <Item>
+      <Key>保存失败</Key>
+      <Value>A gravação falhou</Value>
+    </Item>
+    <Item>
+      <Key>波长</Key>
+      <Value>comprimento de onda</Value>
+    </Item>
+    <Item>
+      <Key>保存成功！</Key>
+      <Value>Salve bem sucedido!</Value>
+    </Item>
+    <Item>
+      <Key>开始</Key>
+      <Value>iniciar</Value>
+    </Item>
+    <Item>
+      <Key>正在停止分选...</Key>
+      <Value>Parar a classificação</Value>
+    </Item>
+    <Item>
+      <Key>吹气设备连接失败</Key>
+      <Value>Falha na ligação do dispositivo de sopro</Value>
+    </Item>
+    <Item>
+      <Key>正在启动分选...</Key>
+      <Value>Iniciar a classificação</Value>
+    </Item>
+    <Item>
+      <Key>停止分选</Key>
+      <Value>Parar de ordenar</Value>
+    </Item>
+    <Item>
+      <Key>启动分选</Key>
+      <Value>Iniciar a classificação</Value>
+    </Item>
+    <Item>
+      <Key>清空标签</Key>
+      <Value>Limpar as marcas</Value>
+    </Item>
+    <Item>
+      <Key>删除</Key>
+      <Value>apagar</Value>
+    </Item>
+    <Item>
+      <Key>确定删除样本吗？</Key>
+      <Value>Tem a certeza de apagar a amostra?</Value>
+    </Item>
+    <Item>
+      <Key>移动</Key>
+      <Value>mover</Value>
+    </Item>
+    <Item>
+      <Key>选点</Key>
+      <Value>Seleccionar pontos</Value>
+    </Item>
+    <Item>
+      <Key>画线</Key>
+      <Value>Desenhar linhas</Value>
+    </Item>
+    <Item>
+      <Key>画矩形</Key>
+      <Value>Desenhar um rectângulo</Value>
+    </Item>
+    <Item>
+      <Key>自适应</Key>
+      <Value>auto-adaptação</Value>
+    </Item>
+    <Item>
+      <Key>抠图</Key>
+      <Value>Recorte</Value>
+    </Item>
+    <Item>
+      <Key>处理后的数据已经存在，是否重新生成？</Key>
+      <Value>Os dados processados já existem. Deseja regenerá-los?</Value>
+    </Item>
+    <Item>
+      <Key>预处理处理中...</Key>
+      <Value>Pré-processamento</Value>
+    </Item>
+    <Item>
+      <Key>停止训练</Key>
+      <Value>Pare de treinar</Value>
+    </Item>
+    <Item>
+      <Key>开始训练</Key>
+      <Value>Iniciar a formação</Value>
+    </Item>
+    <Item>
+      <Key>白校准板光谱数据</Key>
+      <Value>Dados espectrais da placa branca de calibração</Value>
+    </Item>
+    <Item>
+      <Key>白校准板原始数据</Key>
+      <Value>Dados brutos do quadro de calibração branco</Value>
+    </Item>
+    <Item>
+      <Key>黑校准板光谱数据</Key>
+      <Value>Dados espectrais da placa de calibração preta</Value>
+    </Item>
+    <Item>
+      <Key>黑校准板原始数据</Key>
+      <Value>Dados brutos da placa de calibração preta</Value>
+    </Item>
+    <Item>
+      <Key>请选择白板光谱反射率文件</Key>
+      <Value>Seleccione por favor o ficheiro de reflectância espectral do quadro branco</Value>
+    </Item>
+    <Item>
+      <Key>白板光谱反射率文件下找不到对应的文件</Key>
+      <Value>Não foi possível encontrar o ficheiro correspondente sob o ficheiro de reflectância espectral do quadro branco</Value>
+    </Item>
+    <Item>
+      <Key>白板光谱反射率文件加载成功</Key>
+      <Value>O ficheiro de reflectância espectral do quadro branco foi carregado com sucesso</Value>
+    </Item>
+    <Item>
+      <Key>解析白板光谱反射率文件失败，请检查</Key>
+      <Value>Falha ao analisar o ficheiro de reflectância espectral do quadro branco, verifique por favor</Value>
+    </Item>
+    <Item>
+      <Key>请选择黑板光谱反射率文件</Key>
+      <Value>Seleccione por favor o ficheiro de reflectância espectral do quadro negro</Value>
+    </Item>
+    <Item>
+      <Key>黑板光谱反射率文件下找不到对应的文件</Key>
+      <Value>Não foi possível encontrar o ficheiro correspondente sob o ficheiro de reflectância espectral do quadro negro</Value>
+    </Item>
+    <Item>
+      <Key>黑板光谱反射率文件加载成功</Key>
+      <Value>O ficheiro de reflectância espectral do quadro negro foi carregado com sucesso</Value>
+    </Item>
+    <Item>
+      <Key>解析黑板光谱反射率文件失败，请检查</Key>
+      <Value>Falha ao analisar o ficheiro de reflectância espectral do quadro negro, verifique por favor</Value>
+    </Item>
+    <Item>
+      <Key>请选择线原始数据文件</Key>
+      <Value>Selecione o arquivo de dados original para a linha</Value>
+    </Item>
+    <Item>
+      <Key>白校准原始数据文件下找不到对应的文件</Key>
+      <Value>O arquivo correspondente não pode ser encontrado no arquivo de dados brutos de calibração branca</Value>
+    </Item>
+    <Item>
+      <Key>白校准原始数据文件的光谱通道不符合，请重新选择</Key>
+      <Value>O canal espectral do arquivo de dados original de calibração branca não corresponde, selecione novamente</Value>
+    </Item>
+    <Item>
+      <Key>白校准原始数据文件的空间通道不符合，请重新选择</Key>
+      <Value>O canal espacial do arquivo de dados original de calibração branca não corresponde, selecione novamente</Value>
+    </Item>
+    <Item>
+      <Key>白校准原始数据文件加载成功</Key>
+      <Value>O ficheiro de dados brutos de calibração branca foi carregado com sucesso</Value>
+    </Item>
+    <Item>
+      <Key>解析线原始数据文件失败，请检查</Key>
+      <Value>Não foi possível analisar o ficheiro de dados original da linha, verifique por favor</Value>
+    </Item>
+    <Item>
+      <Key>请选择黑校准原始数据文件</Key>
+      <Value>Selecione o arquivo de dados brutos de calibração preto</Value>
+    </Item>
+    <Item>
+      <Key>黑校准原始数据文件下找不到对应的文件</Key>
+      <Value>Não foi possível encontrar o arquivo correspondente no arquivo de dados brutos de calibração preta</Value>
+    </Item>
+    <Item>
+      <Key>黑校准原始数据文件的光谱通道不符合，请重新选择</Key>
+      <Value>O canal espectral do arquivo de dados original de calibração preta não corresponde, por favor, selecione novamente</Value>
+    </Item>
+    <Item>
+      <Key>黑校准原始数据文件的空间通道不符合，请重新选择</Key>
+      <Value>O canal espacial do arquivo de dados original de calibração preta não corresponde, selecione novamente</Value>
+    </Item>
+    <Item>
+      <Key>黑校准原始数据文件加载成功</Key>
+      <Value>O ficheiro de dados brutos de calibração preto foi carregado com sucesso</Value>
+    </Item>
+    <Item>
+      <Key>解析黑校准原始数据文件失败，请检查</Key>
+      <Value>Falha ao analisar o arquivo de dados brutos de calibração preta, verifique por favor</Value>
+    </Item>
+    <Item>
+      <Key>未找到白校准板反射率数据文件</Key>
+      <Value>Ficheiro de dados de reflectância da placa de calibração branca não encontrado</Value>
+    </Item>
+    <Item>
+      <Key>未找到白校准板原始数据文件</Key>
+      <Value>Arquivo de dados original da placa de calibração branca não encontrado</Value>
+    </Item>
+    <Item>
+      <Key>白校准板原始数据文件异常</Key>
+      <Value>O arquivo de dados original da placa branca da calibração é anormal</Value>
+    </Item>
+    <Item>
+      <Key>未找到黑校准板反射率数据文件</Key>
+      <Value>Ficheiro de dados de reflectância da placa de calibração preta não encontrado</Value>
+    </Item>
+    <Item>
+      <Key>未找到黑校准板原始数据文件</Key>
+      <Value>Arquivo de dados original da placa de calibração preta não encontrado</Value>
+    </Item>
+    <Item>
+      <Key>黑校准板原始数据文件异常</Key>
+      <Value>Anormalidade do arquivo de dados original da placa de calibração preta</Value>
+    </Item>
+    <Item>
+      <Key>滤波长度：</Key>
+      <Value>Comprimento do filtro:</Value>
+    </Item>
+    <Item>
+      <Key>当前设备可用内存为{0}MB,一次最多可采集{1}帧</Key>
+      <Value>A memória disponível do dispositivo actual é {0}MB , pode coletar até {1} quadros de cada vez</Value>
+    </Item>
+    <Item>
+      <Key>无法获取设备可用内存，采集过程中会不断增加占用内存，请视情况停止采集</Key>
+      <Value>Não foi possível obter a memória disponível do dispositivo. Durante o processo de recolha, a utilização da memória continuará a aumentar. Pare por favor a recolha dependendo da situação</Value>
+    </Item>
+    <Item>
+      <Key>文件已存在</Key>
+      <Value>ficheiro já existe</Value>
+    </Item>
+    <Item>
+      <Key>文件不存在</Key>
+      <Value>o ficheiro não existe</Value>
+    </Item>
+    <Item>
+      <Key>请选择</Key>
+      <Value>Seleccione por favor</Value>
+    </Item>
+    <Item>
+      <Key>不显示</Key>
+      <Value>Não mostrar</Value>
+    </Item>
+    <Item>
+      <Key>显示</Key>
+      <Value>display</Value>
+    </Item>
+    <Item>
+      <Key>参数配置必须大于零</Key>
+      <Value>A configuração do parâmetro deve ser maior que zero</Value>
+    </Item>
+    <Item>
+      <Key>起始像素和终止像素必须在像素个数范围内</Key>
+      <Value>O pixel inicial e o pixel final devem estar dentro do intervalo de contagem de pixels</Value>
+    </Item>
+    <Item>
+      <Key>起始像素不能大于终止像素</Key>
+      <Value>O pixel inicial não pode ser maior do que o pixel final</Value>
+    </Item>
+    <Item>
+      <Key>起始像素必须在像素个数[0~{0}]范围内</Key>
+      <Value>O pixel inicial deve estar dentro do intervalo de 0~{0} pixels</Value>
+    </Item>
+    <Item>
+      <Key>终止像素必须在像素个数[0~{0}]范围内</Key>
+      <Value>O pixel de terminação deve estar dentro do intervalo de 0~{0} pixels</Value>
+    </Item>
+    <Item>
+      <Key>终止像素不能小于起始像素</Key>
+      <Value>O pixel final não pode ser menor do que o pixel inicial</Value>
+    </Item>
+    <Item>
+      <Key>二值化</Key>
+      <Value>Binarização</Value>
+    </Item>
+    <Item>
+      <Key>二值化反转</Key>
+      <Value>Inversão da binarização</Value>
+    </Item>
+    <Item>
+      <Key>关于</Key>
+      <Value>cerca de</Value>
+    </Item>
+    <Item>
+      <Key>版本：</Key>
+      <Value>edição:</Value>
+    </Item>
+    <Item>
+      <Key>已是最新版本</Key>
+      <Value>Já é a versão mais recente</Value>
+    </Item>
+    <Item>
+      <Key>下载并更新</Key>
+      <Value>Transferir e actualizar</Value>
+    </Item>
+    <Item>
+      <Key>立即更新</Key>
+      <Value>Actualizar Agora</Value>
+    </Item>
+    <Item>
+      <Key>已下载({0})</Key>
+      <Value>Transferido ({0})</Value>
+    </Item>
+    <Item>
+      <Key>请允许来自未知发布者的应用对你的设备进行更改</Key>
+      <Value>Permita que aplicativos de editores desconhecidos façam alterações no seu dispositivo</Value>
+    </Item>
+    <Item>
+      <Key>应用成功!</Key>
+      <Value>Aplicação bem sucedida!</Value>
+    </Item>
+    <Item>
+      <Key>标签为空？</Key>
+      <Value>O rótulo está vazio?</Value>
+    </Item>
+    <Item>
+      <Key>低</Key>
+      <Value>baixo</Value>
+    </Item>
+    <Item>
+      <Key>中</Key>
+      <Value>em</Value>
+    </Item>
+    <Item>
+      <Key>高</Key>
+      <Value>alta</Value>
+    </Item>
+    <Item>
+      <Key>启动中...</Key>
+      <Value>Iniciar</Value>
+    </Item>
+    <Item>
+      <Key>点选区域</Key>
+      <Value>Seleccionar a Área</Value>
+    </Item>
+    <Item>
+      <Key>存在未标记类型的选区，请核实</Key>
+      <Value>Existem tipos de seleção não marcados, por favor verifique</Value>
+    </Item>
+    <Item>
+      <Key>轮廓数：</Key>
+      <Value>Número de contornos:</Value>
+    </Item>
+    <Item>
+      <Key>计算中</Key>
+      <Value>No processo de cálculo</Value>
+    </Item>
+    <Item>
+      <Key>平滑算法</Key>
+      <Value>Algoritmo de suavização</Value>
+    </Item>
+    <Item>
+      <Key>滤波长度</Key>
+      <Value>Comprimento do filtro</Value>
+    </Item>
+    <Item>
+      <Key>滤波次数</Key>
+      <Value>Frequência do filtro</Value>
+    </Item>
+    <Item>
+      <Key>尺度缩放算法</Key>
+      <Value>Algoritmo de escala</Value>
+    </Item>
+    <Item>
+      <Key>散射校正</Key>
+      <Value>Correcção de dispersão</Value>
+    </Item>
+    <Item>
+      <Key>基线校正</Key>
+      <Value>Correção basal</Value>
+    </Item>
+    <Item>
+      <Key>均值滤波</Key>
+      <Value>Filtragem média</Value>
+    </Item>
+    <Item>
+      <Key>不使用</Key>
+      <Value>Não utilizado</Value>
+    </Item>
+    <Item>
+      <Key>标准化</Key>
+      <Value>Normalização</Value>
+    </Item>
+    <Item>
+      <Key>一阶导数</Key>
+      <Value>Primeira derivada</Value>
+    </Item>
+    <Item>
+      <Key>二阶导数</Key>
+      <Value>Segundo derivado</Value>
+    </Item>
+    <Item>
+      <Key>请先导入相机配置文件（可点击软件左下角导入）</Key>
+      <Value>Por favor, importa primeiro o ficheiro de configuração da câmara (clique no canto inferior esquerdo do software para importar)</Value>
+    </Item>
+    <Item>
+      <Key>导出中</Key>
+      <Value>Exportar em progresso</Value>
+    </Item>
+    <Item>
+      <Key>导出完成</Key>
+      <Value>Exportação completada</Value>
+    </Item>
+    <Item>
+      <Key>未分类</Key>
+      <Value>Não classificado</Value>
+    </Item>
+    <Item>
+      <Key>背景</Key>
+      <Value>fundo</Value>
+    </Item>
+    <Item>
+      <Key>目标</Key>
+      <Value>alvo</Value>
+    </Item>
+    <Item>
+      <Key>缺少校准文件，请开灯采集白板数据，然后关灯采集黑板数据，进行校准。</Key>
+      <Value>Falta de ficheiros de calibração, recalibração necessária</Value>
+    </Item>
+    <Item>
+      <Key>相机与校准文件不匹配，需重新校准</Key>
+      <Value>A câmera não corresponde ao ficheiro de calibração e precisa ser recalibrada</Value>
+    </Item>
+    <Item>
+      <Key>增益或曝光时间已修改，请确定是否需要重新校准</Key>
+      <Value>O tempo de ganho e exposição no ficheiro de calibração foram modificados</Value>
+    </Item>
+    <Item>
+      <Key>矩形</Key>
+      <Value>rectângulo</Value>
+    </Item>
+    <Item>
+      <Key>画笔</Key>
+      <Value>pincel de pintura</Value>
+    </Item>
+    <Item>
+      <Key>点</Key>
+      <Value>ponto</Value>
+    </Item>
+    <Item>
+      <Key>抠图</Key>
+      <Value>Cortar a imagem</Value>
+    </Item>
+    <Item>
+      <Key>点选区</Key>
+      <Value>Área de seleção de pontos</Value>
+    </Item>
+    <Item>
+      <Key>魔法棒</Key>
+      <Value>Palha mágica</Value>
+    </Item>
+    <Item>
+      <Key>停止气吹</Key>
+      <Value>Pare de soprar ar</Value>
+    </Item>
+    <Item>
+      <Key>启动气吹</Key>
+      <Value>Iniciar o sopro de ar</Value>
+    </Item>
+    <Item>
+      <Key>光谱</Key>
+      <Value>espectro</Value>
+    </Item>
+    <Item>
+      <Key>同一图片文件不可追加，请重新选择图片</Key>
+      <Value>O mesmo ficheiro de imagem não pode ser adicionado. Por favor escolha uma nova imagem</Value>
+    </Item>
+    <Item>
+      <Key>追加的图片格式不匹配，请重新选择图片</Key>
+      <Value>O formato da imagem adicionada não coincide. Por favor escolha uma nova imagem</Value>
+    </Item>
+    <Item>
+      <Key>数据复制中，请稍后</Key>
+      <Value>Reprodução de dados em curso, por favor esperem</Value>
+    </Item>
+    <Item>
+      <Key>训练图片必须是反射率图片</Key>
+      <Value>A imagem de treinamento deve ser uma imagem de reflexão</Value>
+    </Item>
+    <Item>
+      <Key>无法打开训练图片</Key>
+      <Value>Não foi possível abrir a imagem de treinamento</Value>
+    </Item>
+    <Item>
+      <Key>未找到白校准系数文件</Key>
+      <Value>Ficheiro de coeficiente de calibração branco não encontrado</Value>
+    </Item>
+    <Item>
+      <Key>设置ROI失败</Key>
+      <Value>Fallou a configuração do ROI</Value>
+    </Item>
+    <Item>
+      <Key>模型的序列号与相机的不匹配</Key>
+      <Value>O número de série do modelo não corresponde à câmera</Value>
+    </Item>
+    <Item>
+      <Key>相机设置工作模式失败</Key>
+      <Value>O modo de funcionamento da configuração da câmara falhou</Value>
+    </Item>
+    <Item>
+      <Key>轮廓区域</Key>
+      <Value>Área ultrapassada</Value>
+    </Item>
+    <Item>
+      <Key>训练失败</Key>
+      <Value>O treinamento falhou</Value>
+    </Item>
+    <Item>
+      <Key>该模型的波长通道与训练图片不匹配</Key>
+      <Value>O canal de comprimento de onda do modelo não corresponde à imagem de treinamento</Value>
+    </Item>
+    <Item>
+      <Key>已加载图片与该模型的标签不匹配，是否重新加载图片？</Key>
+      <Value>A imagem carregada não corresponde à etiqueta do modelo. Você quer recargar a imagem?</Value>
+    </Item>
+    <Item>
+      <Key>应用模型中...</Key>
+      <Value>No modelo de aplicação</Value>
+    </Item>
+    <Item>
+      <Key>计算轮廓中</Key>
+      <Value>Calcular o contorno</Value>
+    </Item>
+    <Item>
+      <Key>计算反射率中</Key>
+      <Value>Calcular a reflexão</Value>
+    </Item>
+    <Item>
+      <Key>请选择文件夹</Key>
+      <Value>Por favor, escolha uma pasta</Value>
+    </Item>
+    <Item>
+      <Key>滤波长度:</Key>
+      <Value>Longitude do filtro:</Value>
+    </Item>
+    <Item>
+      <Key>,滤波次数:</Key>
+      <Value>Tempos de filtração:</Value>
+    </Item>
+    <Item>
+      <Key>白校准系数文件</Key>
+      <Value>Ficheiro de coeficiente de calibração branco</Value>
+    </Item>
+    <Item>
+      <Key>白校准文件</Key>
+      <Value>Ficheiro de calibração branca</Value>
+    </Item>
+    <Item>
+      <Key>黑校准文件</Key>
+      <Value>Ficheiro de calibração negra</Value>
+    </Item>
+    <Item>
+      <Key>请选择白校准系数文件</Key>
+      <Value>Por favor seleccione o ficheiro de coeficiente de calibração branco</Value>
+    </Item>
+    <Item>
+      <Key>白校准系数文件不存在</Key>
+      <Value>O ficheiro de coeficiente de calibração branco não existe</Value>
+    </Item>
+    <Item>
+      <Key>白校准系数文件加载成功</Key>
+      <Value>O ficheiro de coeficiente de calibração branco foi carregado com sucesso</Value>
+    </Item>
+    <Item>
+      <Key>解析白校准系数文件失败，请检查</Key>
+      <Value>Fallou a análise do ficheiro de coeficiente de calibração branco, verifique</Value>
+    </Item>
+    <Item>
+      <Key>请选择白校准文件</Key>
+      <Value>Por favor escolha um ficheiro de calibração branco</Value>
+    </Item>
+    <Item>
+      <Key>白校准文件不存在</Key>
+      <Value>O ficheiro de calibração branco não existe</Value>
+    </Item>
+    <Item>
+      <Key>白校准文件类型不是线</Key>
+      <Value>O tipo de ficheiro de calibração branca não é linha</Value>
+    </Item>
+    <Item>
+      <Key>白校准文件的光谱通道不符合，请重新选择</Key>
+      <Value>O canal espectral no ficheiro de calibração branca não coincide, por favor escolha novamente</Value>
+    </Item>
+    <Item>
+      <Key>白校准文件的空间通道不符合，请重新选择</Key>
+      <Value>O canal espacial do ficheiro de calibração branca não coincide, por favor escolha novamente</Value>
+    </Item>
+    <Item>
+      <Key>白校准文件加载成功</Key>
+      <Value>Ficheiro de calibração branca carregado com sucesso</Value>
+    </Item>
+    <Item>
+      <Key>解析白校准文件失败，请检查</Key>
+      <Value>Fallou a análise do ficheiro de calibração branca, verifique</Value>
+    </Item>
+    <Item>
+      <Key>请选择黑校准文件</Key>
+      <Value>Por favor seleccione o ficheiro de calibração negra</Value>
+    </Item>
+    <Item>
+      <Key>黑校准文件不存在</Key>
+      <Value>O ficheiro de calibração negra não existe</Value>
+    </Item>
+    <Item>
+      <Key>黑校准文件类型不是线</Key>
+      <Value>O tipo de ficheiro de calibração negra não é linha</Value>
+    </Item>
+    <Item>
+      <Key>黑校准文件的光谱通道不符合，请重新选择</Key>
+      <Value>O canal espectral no ficheiro de calibração negra não coincide, por favor escolha novamente</Value>
+    </Item>
+    <Item>
+      <Key>黑校准文件的空间通道不符合，请重新选择</Key>
+      <Value>O canal espacial do ficheiro de calibração negra não coincide, por favor escolha novamente</Value>
+    </Item>
+    <Item>
+      <Key>黑校准文件加载成功</Key>
+      <Value>Ficheiro de calibração negra carregado com sucesso</Value>
+    </Item>
+    <Item>
+      <Key>解析黑校准文件失败，请检查</Key>
+      <Value>Fallou a análise do ficheiro de calibração negra, verifique</Value>
+    </Item>
+    <Item>
+      <Key>未找到白校准文件</Key>
+      <Value>Ficheiro de calibração branca não encontrado</Value>
+    </Item>
+    <Item>
+      <Key>白校准文件异常</Key>
+      <Value>Ficheiro de calibração branca anormal</Value>
+    </Item>
+    <Item>
+      <Key>未找到黑校准文件</Key>
+      <Value>Ficheiro de calibração negra não encontrado</Value>
+    </Item>
+    <Item>
+      <Key>黑校准文件异常</Key>
+      <Value>Anormalidade do ficheiro de calibração negra</Value>
+    </Item>
+    <Item>
+      <Key>标签信息</Key>
+      <Value>Informação de etiqueta</Value>
+    </Item>
+    <Item>
+      <Key>支持的波长范围：</Key>
+      <Value>Rango de comprimento de onda suportado:</Value>
+    </Item>
+    <Item>
+      <Key>使用的波长范围：</Key>
+      <Value>Rango de comprimentos de onda usados:</Value>
+    </Item>
+    <Item>
+      <Key>传感器：</Key>
+      <Value>Sensor:</Value>
+    </Item>
+    <Item>
+      <Key>备注：</Key>
+      <Value>comentários:</Value>
+    </Item>
+    <Item>
+      <Key>白校准系数文件已存在</Key>
+      <Value>O ficheiro de coeficiente de calibração branco já existe</Value>
+    </Item>
+    <Item>
+      <Key>白校准文件已存在</Key>
+      <Value>O ficheiro de calibração branca já existe</Value>
+    </Item>
+    <Item>
+      <Key>黑校准文件已存在</Key>
+      <Value>O ficheiro de calibração negra já existe</Value>
+    </Item>
+    <Item>
+      <Key>新增预处理算法</Key>
+      <Value>Engadir algoritmo de preprocesso</Value>
+    </Item>
+    <Item>
+      <Key>修改预处理算法</Key>
+      <Value>Modificar o algoritmo de preprocesso</Value>
+    </Item>
+    <Item>
+      <Key>必须为奇数</Key>
+      <Value>Deve ser um número estranho</Value>
+    </Item>
+    <Item>
+      <Key>修改失败!</Key>
+      <Value>A modificação falhou!</Value>
+    </Item>
+    <Item>
+      <Key>修改成功</Key>
+      <Value>Modificado com sucesso</Value>
+    </Item>
+    <Item>
+      <Key>文件名：</Key>
+      <Value>Nome do ficheiro:</Value>
+    </Item>
+    <Item>
+      <Key>设备型号：</Key>
+      <Value>Modelo de equipamento:</Value>
+    </Item>
+    <Item>
+      <Key>设备序列号：</Key>
+      <Value>Número de série do equipamento:</Value>
+    </Item>
+    <Item>
+      <Key>曝光时间：</Key>
+      <Value>tempo de exposição:</Value>
+    </Item>
+    <Item>
+      <Key>增益：</Key>
+      <Value>Ganha:</Value>
+    </Item>
+    <Item>
+      <Key>继续</Key>
+      <Value>continuar</Value>
+    </Item>
+    <Item>
+      <Key>结束分选</Key>
+      <Value>Acabar a ordenação</Value>
+    </Item>
+    <Item>
+      <Key>开始分选</Key>
+      <Value>Começa a ordenar</Value>
+    </Item>
+    <Item>
+      <Key>模型关联的校准文件不存在，是否使用当前目录下的黑白校准文件？</Key>
+      <Value>O ficheiro de calibração associado ao modelo não existe. Deveríamos usar o ficheiro de calibração negro e branco na diretória actual?</Value>
+    </Item>
+    <Item>
+      <Key>平滑处理</Key>
+      <Value>Processo suave</Value>
+    </Item>
+    <Item>
+      <Key>尺度缩放</Key>
+      <Value>Escala de escala</Value>
+    </Item>
+    <Item>
+      <Key>SG平滑</Key>
+      <Value>SG Smooth</Value>
+    </Item>
+    <Item>
+      <Key>滑动平滑</Key>
+      <Value>Deslizamento suave</Value>
+    </Item>
+    <Item>
+      <Key>最大最小归一化</Key>
+      <Value>Normalização mínima máxima</Value>
+    </Item>
+    <Item>
+      <Key>有效起始波长</Key>
+      <Value>Longitude de onda inicial efetiva</Value>
+    </Item>
+    <Item>
+      <Key>有效结束波长</Key>
+      <Value>Longitude de onda efetiva final</Value>
+    </Item>
+    <Item>
+      <Key>是否启用扣除背景</Key>
+      <Value>Você quer activar a dedução de fundo</Value>
+    </Item>
+    <Item>
+      <Key>背景反射率范围起始值(0~1)</Key>
+      <Value>Valor inicial da gama de reflexão do fundo (0~1)</Value>
+    </Item>
+    <Item>
+      <Key>背景反射率范围结束值(0~1)</Key>
+      <Value>Valor final da faixa de reflexão de fundo (0~1)</Value>
+    </Item>
+    <Item>
+      <Key>未找到相机配置文件，是否导入？（注: 相机配置文件一般在相机配套的U盘中）</Key>
+      <Value>Ficheiro de configuração da câmara não encontrado, você quer importar? (Nota: Os arquivos de configuração das câmaras são normalmente armazenados na unidade USB que vem com a câmara.)</Value>
+    </Item>
+    <Item>
+      <Key>气吹设备连接失败</Key>
+      <Value>A conexão de equipamento de sopro de ar falhou</Value>
+    </Item>
+    <Item>
+      <Key>缺少校准文件，需重新校准</Key>
+      <Value>Falta de ficheiros de calibração, recalibração necessária</Value>
+    </Item>
+    <Item>
+      <Key>请选择文件</Key>
+      <Value>Por favor escolha um ficheiro</Value>
+    </Item>
+    <Item>
+      <Key>文件被占用</Key>
+      <Value>O arquivo está ocupado</Value>
+    </Item>
+    <Item>
+      <Key>找不到文件路径</Key>
+      <Value>Não foi possível encontrar o caminho do ficheiro</Value>
+    </Item>
+    <Item>
+      <Key>文件已被其他程序打开</Key>
+      <Value>O ficheiro foi aberto por outro programa</Value>
+    </Item>
+    <Item>
+      <Key>导出失败</Key>
+      <Value>A exportação falhou</Value>
+    </Item>
+    <Item>
+      <Key>日期格式不正确，转换日期失败！</Key>
+      <Value>Formato de data incorrecto, a conversão de data falhou!</Value>
+    </Item>
+    <Item>
+      <Key>数字格式不正确，转换数字失败！</Key>
+      <Value>O formato de números é incorrecto, a conversão de números falhou!</Value>
+    </Item>
+    <Item>
+      <Key>工作表{0}列数与模版不匹配</Key>
+      <Value>O número de colunas na folha de trabalho {0} não corresponde ao modelo</Value>
+    </Item>
+    <Item>
+      <Key>工作表中的“{0}”列无法识别</Key>
+      <Value>A coluna «{0}» na folha de trabalho não é reconhecida</Value>
+    </Item>
+    <Item>
+      <Key>原始光谱</Key>
+      <Value>Espectro original</Value>
+    </Item>
+    <Item>
+      <Key>预处理后的光谱</Key>
+      <Value>Espectros pré-processados</Value>
+    </Item>
+    <Item>
+      <Key>算法名称</Key>
+      <Value>Nome do algoritmo</Value>
+    </Item>
+    <Item>
+      <Key>参数信息</Key>
+      <Value>informação de parâmetros</Value>
+    </Item>
+    <Item>
+      <Key>名称</Key>
+      <Value>nome</Value>
+    </Item>
+    <Item>
+      <Key>颜色</Key>
+      <Value>cor</Value>
+    </Item>
+    <Item>
+      <Key>编码</Key>
+      <Value>código</Value>
+    </Item>
+    <Item>
+      <Key>阈值</Key>
+      <Value>limiar</Value>
+    </Item>
+    <Item>
+      <Key>备注</Key>
+      <Value>comentários</Value>
+    </Item>
+    <Item>
+      <Key>X坐标：</Key>
+      <Value>Coordenada X:</Value>
+    </Item>
+    <Item>
+      <Key>请选择行</Key>
+      <Value>Por favor, escolha uma fila</Value>
+    </Item>
+    <Item>
+      <Key>请先选择白校准区域</Key>
+      <Value>Por favor, escolha primeiro a área de calibração branca</Value>
+    </Item>
+    <Item>
+      <Key>连接</Key>
+      <Value>conectar</Value>
+    </Item>
+    <Item>
+      <Key>应用中</Key>
+      <Value>Em aplicação</Value>
+    </Item>
+    <Item>
+      <Key>请先选择COM口</Key>
+      <Value>Por favor, escolha primeiro o porto COM</Value>
+    </Item>
+    <Item>
+      <Key>吹气</Key>
+      <Value>soprar</Value>
+    </Item>
+    <Item>
+      <Key>请先停止正在运行的采集功能</Key>
+      <Value>Por favor, pare a função de coleção em execução primeiro</Value>
+    </Item>
+    <Item>
+      <Key>采集图像是校准数据，无法保存成原始文件</Key>
+      <Value>As imagens coletadas são dados de calibração e não podem ser guardadas como arquivos originais</Value>
+    </Item>
+    <Item>
+      <Key>采集图像是原始数据，无法保存成校准后的文件</Key>
+      <Value>As imagens coletadas são dados brutos e não podem ser guardadas como ficheiros calibrados</Value>
+    </Item>
+    <Item>
+      <Key>白校准</Key>
+      <Value>Calibração branca</Value>
+    </Item>
+    <Item>
+      <Key>保存并切换至黑校准</Key>
+      <Value>Guardar e mudar para a calibração negra</Value>
+    </Item>
+    <Item>
+      <Key>黑校准</Key>
+      <Value>Calibração negra</Value>
+    </Item>
+    <Item>
+      <Key>保存并切换至白校准</Key>
+      <Value>Guardar e mudar para calibração branca</Value>
+    </Item>
+    <Item>
+      <Key>请先选择校准区域</Key>
+      <Value>Por favor, escolha primeiro a área de calibração</Value>
+    </Item>
+    <Item>
+      <Key>相机配置已导入</Key>
+      <Value>A configuração da câmara foi importada</Value>
+    </Item>
+    <Item>
+      <Key>相机配置导入成功</Key>
+      <Value>A configuração da câmara foi importada com sucesso</Value>
+    </Item>
+    <Item>
+      <Key>相机配置导入失败</Key>
+      <Value>A importação da configuração da câmara falhou</Value>
+    </Item>
+    <Item>
+      <Key>相机已断开</Key>
+      <Value>A câmera foi desconectada</Value>
+    </Item>
+    <Item>
+      <Key>相机已连接</Key>
+      <Value>Cámara conectada</Value>
+    </Item>
+    <Item>
+      <Key>停止调节清晰度和信号量</Key>
+      <Value>Pare de ajustar a clareza e quantidade de sinal</Value>
+    </Item>
+    <Item>
+      <Key>开始调节清晰度和信号量</Key>
+      <Value>Começa a ajustar a clareza e o volume do sinal</Value>
+    </Item>
+    <Item>
+      <Key>保存数据</Key>
+      <Value>Guardar dados</Value>
+    </Item>
+    <Item>
+      <Key>正在保存高光谱数据,请稍等...</Key>
+      <Value>Guardando dados hiperspectrais, por favor esperem</Value>
+    </Item>
+    <Item>
+      <Key>内存使用量过高，采集已暂停</Key>
+      <Value>O uso da memória é muito alto, a coleção foi pausada</Value>
+    </Item>
+    <Item>
+      <Key>帧频或曝光时间已修改，请重新进行校准</Key>
+      <Value>A taxa de quadro ou tempo de exposição foi modificada, por favor recalibre</Value>
+    </Item>
+    <Item>
+      <Key>请先选择训练图片</Key>
+      <Value>Por favor, escolha primeiro a imagem de treinamento</Value>
+    </Item>
+    <Item>
+      <Key>模型训练</Key>
+      <Value>treinamento modelo</Value>
+    </Item>
+    <Item>
+      <Key>正在训练模型,请稍等...</Key>
+      <Value>Modelo de treinamento, por favor esperem</Value>
+    </Item>
+    <Item>
+      <Key>模型验证</Key>
+      <Value>Validação do modelo</Value>
+    </Item>
+    <Item>
+      <Key>模型验证中...</Key>
+      <Value>Durante a validação do modelo</Value>
+    </Item>
+    <Item>
+      <Key>请先进行校准</Key>
+      <Value>Por favor, calibre primeiro</Value>
+    </Item>
+    <Item>
+      <Key>未找到校准文件，请先进行校准</Key>
+      <Value>Ficheiro de calibração não encontrado, por favor calibre primeiro</Value>
+    </Item>
+    <Item>
+      <Key>校准文件已过期，是否重新校准？</Key>
+      <Value>O ficheiro de calibração expirou, você quer recalibrar?</Value>
+    </Item>
+    <Item>
+      <Key>白校准文件已过期，是否重新校准？</Key>
+      <Value>O ficheiro de calibração branca expirou. Deveria ser recalibrado?</Value>
+    </Item>
+    <Item>
+      <Key>黑校准文件已过期，是否重新校准？</Key>
+      <Value>O ficheiro de calibração negra expirou. Deveria ser recalibrado?</Value>
+    </Item>
+    <Item>
+      <Key>正在努力加载中，请稍等......</Key>
+      <Value>Tentando carregar, por favor esperem</Value>
+    </Item>
+    <Item>
+      <Key>已运行：{0}s</Key>
+      <Value>Já correndo: {0}s</Value>
+    </Item>
+    <Item>
+      <Key>取消任务将可能导致数据错误和异常,是否确认取消?</Key>
+      <Value>Cancelar a tarefa pode resultar em erros de dados e excepções. Você tem certeza de que quer cancelar?</Value>
+    </Item>
+    <Item>
+      <Key>取消任务中,请稍等...</Key>
+      <Value>Cancelando tarefa, por favor espera</Value>
+    </Item>
+    <Item>
+      <Key>像素显示区间设置异常，请重新设置</Key>
+      <Value>Configuração anormal do intervalo de visualização de píxel, por favor reinicie</Value>
+    </Item>
+    <Item>
+      <Key>请先输入IP和端口</Key>
+      <Value>Por favor, introduz o IP e o porto primeiro</Value>
+    </Item>
+  </Prompts>
+  <Glossarys />
+  <Interfaces />
+  <Enumerate>
+    <EnumItem>
+      <Key />
+      <Value />
+      <Content />
+    </EnumItem>
+    <EnumItem>
+      <Key>EnumGain</Key>
+      <Value />
+      <Content>
+        <Item>
+          <Key>高</Key>
+          <Value>alto</Value>
+        </Item>
+        <Item>
+          <Key>中</Key>
+          <Value>em</Value>
+        </Item>
+        <Item>
+          <Key>低</Key>
+          <Value>baixo</Value>
+        </Item>
+      </Content>
+    </EnumItem>
+    <EnumItem>
+      <Key>PreprocessTypes</Key>
+      <Value />
+      <Content>
+        <Item>
+          <Key>平滑处理</Key>
+          <Value>Processo suave</Value>
+        </Item>
+        <Item>
+          <Key>基线校正</Key>
+          <Value>Correição de base</Value>
+        </Item>
+        <Item>
+          <Key>尺度缩放</Key>
+          <Value>Escala de escala</Value>
+        </Item>
+      </Content>
+    </EnumItem>
+    <EnumItem>
+      <Key>EnumSmoothingAlgorithm</Key>
+      <Value />
+      <Content>
+        <Item>
+          <Key>SG平滑</Key>
+          <Value>SG Smooth</Value>
+        </Item>
+        <Item>
+          <Key>滑动平滑</Key>
+          <Value>Deslizamento suave</Value>
+        </Item>
+      </Content>
+    </EnumItem>
+    <EnumItem>
+      <Key>EnumScaleScalingAlgorithm</Key>
+      <Value />
+      <Content>
+        <Item>
+          <Key>标准化</Key>
+          <Value>Normalização</Value>
+        </Item>
+        <Item>
+          <Key>最大最小归一化</Key>
+          <Value>Normalização mínima máxima</Value>
+        </Item>
+      </Content>
+    </EnumItem>
+    <EnumItem>
+      <Key>EnumBaselineCorrection</Key>
+      <Value />
+      <Content>
+        <Item>
+          <Key>一阶导数</Key>
+          <Value>Primeira derivada</Value>
+        </Item>
+        <Item>
+          <Key>二阶导数</Key>
+          <Value>Segunda derivada</Value>
+        </Item>
+      </Content>
+    </EnumItem>
+  </Enumerate>
+</LanguageLibrary>
